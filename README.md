@@ -1,5 +1,7 @@
 # Muon: An optimizer for the hidden layers of neural networks
 
+Built on top of Keller Jordan's Muon
+
 This repo contains an implementation of the `Muon` optimizer originally described in [this thread](https://x.com/kellerjordan0/status/1842300916864844014) and [this writeup](https://kellerjordan.github.io/posts/muon/).
 
 ## Installation
